@@ -123,3 +123,4 @@ Allegro supports team design through the design partition workflow, where the bo
 Cadence and Allegro are trademarks of Cadence Design Systems, Inc. Windows is a trademark of Microsoft Corporation. Feature names, menus, and file formats referenced here reflect the current Allegro release line and may differ across versions or licensing tiers.
 
 <!-- m:2d4d15c0b1 -->
+
